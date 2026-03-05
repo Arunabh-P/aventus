@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@theme {
+  --font-display: "Syne", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --color-primary: #e8ff47;
+  --color-primary-fg: #0a0a0a;
+  --color-accent: #ff6b6b;
+  --color-bg: #0a0a0a;
+  --color-surface: #111111;
+  --color-surface-alt: #1a1a1a;
+  --color-text: #f0f0f0;
+  --color-text-muted: #888888;
+  --color-border: #2a2a2a;
+  --spacing-section: 80px;
+  --container-max: 1200px;
+  --card-padding: 24px;
+  --radius: 8px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
